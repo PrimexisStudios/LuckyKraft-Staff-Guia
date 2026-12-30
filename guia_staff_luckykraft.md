@@ -1,3 +1,5 @@
+Escrito por un humano, ordenado por Inteligencia Artificial.
+
 # Guía del Staff — LuckyKraftNetwork
 
 Guía rápida de **comandos**, **tiempos de sanción** y **pasos a seguir** según tu rango.
